@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Data e Hora</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- DIV PRINCIPAL DA PÁGINA -->
+  <div class="pagina">
+    <div class="card">
+
+      <!-- DIV DO TOPO (LOGO) -->
+      <div class="topo">
+        <a href="index.html" class="logo" aria-label="Cássio Creator - página inicial">
+          <span class="logo__simbolos" aria-hidden="true">
+            <span>+</span>
+            <span>−</span>
+            <span>×</span>
+            <span>÷</span>
+          </span>
+          <span class="logo__nome">Calculadora de Cássio <strong>Creator</strong></span>
+        </a>
+      </div>
+
+      <!-- DIV DO CONTEÚDO -->
+      <div class="conteudo">
+        <div class="card__topo">
+          <h1>Data e Hora</h1>
+          <p class="subtitulo">Atualizado a cada segundo</p>
+        </div>
+
+        <div class="relogio">
+          <p id="hora" class="relogio__hora">--:--:--</p>
+          <p id="data" class="relogio__data"></p>
+        </div>
+      </div>
+
+      <!-- DIV DO RODAPÉ -->
+      <div class="rodape">
+        <a href="index.html" class="link">← Voltar para a calculadora</a>
+        <p class="creditos">2026 - Cássio Creator</p>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="datahora.js"></script>
+</body>
+</html>

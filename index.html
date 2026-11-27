@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Cássio Cálculos</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- DIV PRINCIPAL DA PÁGINA -->
+  <div class="pagina">
+    <div class="card">
+
+      <!-- DIV DO TOPO (LOGO) -->
+      <div class="topo">
+        <a href="index.html" class="logo" aria-label="Cássio Creator - página inicial">
+          <span class="logo__simbolos" aria-hidden="true">
+            <span>+</span>
+            <span>−</span>
+            <span>×</span>
+            <span>÷</span>
+          </span>
+          <span class="logo__nome">Calculadora de Cássio <strong>Creator</strong></span>
+        </a>
+      </div>
+
+      <!-- DIV DO CONTEÚDO -->
+      <div class="conteudo">
+
+        <!-- Título -->
+        <div class="card__topo">
+          <h1>Calculadora de Média</h1>
+          <p class="subtitulo">Descubra rapidinho a situação do aluno.</p>
+        </div>
+
+        <!-- Formulário -->
+        <form id="formNotas" novalidate>
+          <div class="campo">
+            <label for="nomeAluno">Nome do aluno</label>
+            <input type="text" id="nomeAluno" name="nomeAluno" placeholder="Digite aqui o nome do aluno" required />
+          </div>
+
+          <div class="linha">
+            <div class="campo">
+              <label for="nota1">Nota 1</label>
+              <input
+                type="number"
+                id="nota1"
+                name="nota1"
+                min="0"
+                max="10"
+                step="0.1"
+                placeholder="0 a 10"
+                required
+              />
+            </div>
+
+            <div class="campo">
+              <label for="nota2">Nota 2</label>
+              <input
+                type="number"
+                id="nota2"
+                name="nota2"
+                min="0"
+                max="10"
+                step="0.1"
+                placeholder="0 a 10"
+                required
+              />
+            </div>
+          </div>
+
+          <p id="mensagemErro" class="erro" role="alert" hidden></p>
+
+          <div class="botoes">
+            <button type="button" id="btnMedia">MÉDIA</button>
+            <button type="button" id="btnSituacao" class="secundario">SITUAÇÃO</button>
+            <button type="button" id="btnLimpar" class="limpar">LIMPAR</button>
+          </div>
+        </form>
+
+        <!-- Resultado -->
+        <div id="resultado" class="resultado oculto" aria-live="polite">
+          <p>
+            <span class="rotulo">Nome do aluno:</span>
+            <span id="nomeResultado"></span>
+          </p>
+
+          <p>
+            <span class="rotulo">Média obtida:</span>
+            <span id="valorMedia" class="valor-media"></span>
+          </p>
+
+          <p id="linhaSituacao" hidden>
+            <span class="rotulo">Situação:</span>
+            <span id="situacaoResultado" class="selo"></span>
+          </p>
+
+          <div class="barra" title="A linha branca marca a média 7,0">
+            <div id="barraPreenchida" class="barra__preenchida"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DIV DO RODAPÉ -->
+      <div class="rodape">
+        <a href="data-hora.html" class="link">🕒 Ver data e hora atual →</a>
+        <p class="creditos">2026 - Cássio Creator</p>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
