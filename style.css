@@ -372,3 +372,97 @@ button.limpar:hover {
     grid-template-columns: 1fr;
   }
 }
+
+/* ===============================
+   LOGIN
+   =============================== */
+.card--login {
+  max-width: 400px;
+}
+
+.botoes-login {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+/* Botões menores, dividindo a linha igualmente */
+.botoes-login button {
+  flex: 1;
+  padding: 8px 10px;
+  font-size: 0.8rem;
+}
+
+#confirmar {
+  color: #00441e;
+  background: #e6ffeb;
+  border-color: #00441e;
+}
+
+#cancelar {
+  color: #470000;
+  background: #ffe1e1;
+  border-color: #470000;
+}
+
+#limpar {
+  color: #444444;
+  background: #ebebeb;
+  border-color: #444444;
+}
+
+.botoes-login button:hover:not(:disabled) {
+  opacity: 0.85;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Mensagens */
+#mensagem {
+  margin-top: 16px;
+  text-align: center;
+}
+
+.sucesso {
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #dcfce7;
+  color: #15803d;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+#tentativas {
+  margin-top: 12px;
+  text-align: center;
+  font-size: 0.8rem;
+  color: #5a6b8c;
+}
+
+/* Título com o botão SAIR à direita */
+.card__topo--com-sair {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.btn-sair {
+  flex-shrink: 0;
+  padding: 6px 14px;
+  border: 1px solid #b91c1c;
+  border-radius: 8px;
+  color: #b91c1c;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+
+.btn-sair:hover {
+  background: #fee2e2;
+}

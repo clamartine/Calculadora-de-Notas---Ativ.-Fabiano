@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login - Cássio Creator</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="login.js" defer></script>
+</head>
+<body>
+  <!-- DIV PRINCIPAL DA PÁGINA -->
+  <div class="pagina">
+    <div class="card card--login">
+
+      <!-- DIV DO TOPO (LOGO) -->
+      <div class="topo">
+        <div class="logo">
+          <span class="logo__simbolos" aria-hidden="true">
+            <span>+</span>
+            <span>−</span>
+            <span>×</span>
+            <span>÷</span>
+          </span>
+          <span class="logo__nome">Calculadora de Cássio <strong>Creator</strong></span>
+        </div>
+      </div>
+
+      <!-- DIV DO CONTEÚDO -->
+      <div class="conteudo">
+        <div class="card__topo">
+          <h1>Área de Login</h1>
+          <p class="subtitulo">Informe seus dados para acessar a calculadora.</p>
+        </div>
+
+        <form id="formLogin" novalidate>
+          <div class="campo">
+            <label for="login">Login:</label>
+            <input type="text" id="login" placeholder="Digite seu login: fabiano" autocomplete="username" required />
+          </div>
+
+          <div class="campo">
+            <label for="senha">Senha:</label>
+            <input type="password" id="senha" placeholder="Digite sua senha: 2026" autocomplete="current-password" required />
+          </div>
+
+          <div class="botoes-login">
+            <button type="submit" id="confirmar">CONFIRMAR</button>
+            <button type="button" id="cancelar">CANCELAR</button>
+            <button type="button" id="limpar">LIMPAR</button>
+          </div>
+        </form>
+
+        <p id="mensagem"></p>
+        <p id="tentativas">Tentativas disponíveis: 3</p>
+      </div>
+
+      <!-- DIV DO RODAPÉ -->
+      <div class="rodape">
+        <p class="creditos">2026 - Cássio Creator</p>
+      </div>
+
+    </div>
+  </div>
+</body>
+</html>
